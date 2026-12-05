@@ -1,0 +1,8 @@
+{
+  "name": "THRONE OFFICIAL",
+  "description": "Official Free Fire esports league platform for THRONE OFFICIAL featuring 15 League Room Slots, JazzCash payment verification, WhatsApp registration, and Pakistan Standard Time match scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
